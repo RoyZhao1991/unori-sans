@@ -1,0 +1,23 @@
+沧循体 / Unori Sans
+Version 0.201
+https://github.com/RoyZhao1991/unori-sans
+
+Modified font software, distributed under the SIL Open Font License 1.1.
+This project retains the following upstream copyright notices.
+
+Noto Sans SC
+Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'
+https://github.com/google/fonts/tree/main/ofl/notosanssc
+
+Manrope
+Copyright 2018 The Manrope Project Authors (https://github.com/googlefonts/manrope)
+Copyright 2019 The Manrope Project Authors (https://github.com/googlefonts/manrope)
+https://github.com/google/fonts/tree/main/ofl/manrope
+
+Plangothic Project V2.9.5795
+Copyright (c) 2024 by Fitzgerald P. Köeingsegg. All rights reserved.
+https://github.com/Losketch/Plangothic-Project/releases/tag/V2.9.5795
+
+The upstream names refer to the sources of the modified font software.
+They do not imply endorsement. Changes include stroke geometry, spacing,
+weight selection and coverage. The original licenses accompany the fonts.
